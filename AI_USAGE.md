@@ -11,4 +11,4 @@
 2. "bs bana kr do ready kr dy ka k ma sirf submit krwao"
 
 ## Chat history
-[Add the exported chat or share link here, plus any later prompts.]
+https://github.com/Nayab-05/event-management-api/blob/142f1b03b89ddeeb1fab51cce42af1100a8a9767/AI_USAGE.md#L11
